@@ -338,3 +338,25 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 99px; }
 @media(min-width:761px){.bloom-map{height:340px}.bloom-heading h1{font-size:43px}.bloom-next .bloom-flower{width:110px;height:110px}.bloom-quick{max-width:600px}.bloom-modules{max-width:850px}}
 @media(max-width:760px){.screen{width:calc(100% - 36px);padding-top:17px}.bloom-heading h1{font-size:30px;line-height:1.1}.bloom-heading p{font-size:14px}.bloom-home-grid{grid-template-columns:1fr;gap:13px}.bloom-map{height:292px}.bloom-core{width:100px;height:100px;box-shadow:0 0 0 8px #dceadc}.bloom-core strong{font-size:27px}.bloom-node{min-height:61px;width:clamp(77px,27%,105px);font-size:11px;padding:6px 3px}.bloom-node b{font-size:14px}.bloom-node small{font-size:10px}.bloom-next{padding:17px;gap:9px}.bloom-next h2{font-size:27px}.bloom-next .bloom-flower{width:66px;height:66px}.bloom-next .bloom-context{font-size:13px}.bloom-quick{gap:9px;margin:13px 0 23px}.bloom-quick button{padding:13px}.nav button[aria-current]::after{display:none}.nav button[aria-current] .nav-icon{color:var(--accent)}.lvl-body{padding-top:18px;padding-inline:18px}}
 @media(max-width:350px){.screen{width:calc(100% - 24px)}.bloom-node{font-size:10px;min-width:70px;width:26%}.bloom-node small{font-size:9px}.bloom-core{width:88px;height:88px}.bloom-core strong{font-size:23px}.bloom-map{height:270px}.bloom-next .bloom-flower{width:50px;height:50px}.bloom-response-tabs{gap:3px}.bloom-response-tabs button{min-width:40px}}
+
+/* Bloom Orbit 1.1 — open map and single-action answer review */
+.bloom-heading{margin-bottom:6px}
+.bloom-map.bloom-map--light{height:250px;max-width:470px;width:100%;margin-inline:auto;background:transparent;border:0;border-radius:0;align-self:center;isolation:isolate}
+.bloom-map--light .bloom-core{top:50%;width:112px;height:auto;min-height:64px;background:transparent;box-shadow:none;border-radius:0;color:var(--ink);gap:3px;line-height:1.2;pointer-events:none}
+.bloom-map--light .bloom-core strong{font-size:35px;font-weight:750;letter-spacing:-.055em;color:var(--accent);white-space:nowrap}
+.bloom-map--light .bloom-core strong span{font-size:23px;font-weight:550;color:var(--muted)}
+.bloom-map--light .bloom-core>span{font-size:11px;color:var(--muted);white-space:nowrap}
+.bloom-map--light .bloom-node{background:none;border:0;box-shadow:none;border-radius:0;width:29%;min-width:0;max-width:110px;min-height:64px;padding:2px 0;display:grid;grid-template-rows:32px 16px 12px;align-content:center;justify-items:center;gap:2px;color:var(--ink);font-size:12px;line-height:1.15;z-index:1}
+.bloom-map--light .bloom-node b{width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:#e5eee7;color:#526b60;font-size:12px;font-weight:720;box-shadow:0 0 0 4px var(--paper)}
+.bloom-map--light .bloom-node span{padding:1px 3px;background:var(--paper);font-weight:550;white-space:nowrap}
+.bloom-map--light .bloom-node small{font-size:10px;font-weight:700;color:var(--accent);background:var(--paper);padding:0 3px}
+.bloom-map--light .bloom-node.is-active b{background:var(--accent);color:white;box-shadow:0 0 0 5px #dce8fc}
+.bloom-map--light .bloom-node.is-active span{color:var(--accent);font-weight:720}
+.bloom-map--light .bloom-node.is-done b{background:#d8eeda;color:#236441}
+.bloom-map--light .bloom-node.is-done b svg{width:17px;height:17px}
+.bloom-map--light .bloom-node.is-locked span{color:var(--muted)}
+.bloom-map--light .bloom-node:focus-visible{outline-offset:0;border-radius:12px}
+.bloom-response--single{min-height:116px;align-content:start;gap:10px}
+@media(min-width:761px){.bloom-map.bloom-map--light{height:280px}.bloom-map--light .bloom-node{font-size:13px}.bloom-map--light .bloom-core strong{font-size:40px}}
+@media(max-width:760px){.bloom-home-grid{gap:7px}.bloom-map.bloom-map--light{height:224px}.bloom-map--light .bloom-node{font-size:11px}.bloom-map--light .bloom-core strong{font-size:32px}.bloom-map--light .bloom-core strong span{font-size:22px}}
+@media(max-width:350px){.bloom-map.bloom-map--light{height:212px}.bloom-map--light .bloom-node{font-size:10px}.bloom-map--light .bloom-core{width:96px}.bloom-map--light .bloom-core strong{font-size:29px}}
